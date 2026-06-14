@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+diagrams/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Local input data and generated results
+data/
+outputs/
+notebooks/.ipynb_checkpoints/
+
+# Generated or local presentation/document artifacts
+*.pdf
+*.PDF
+*.doc
+*.DOC
+*.docx
+*.DOCX
+*.ppt
+*.PPT
+*.pptx
+*.PPTX
+
+# Markdown drafts and generated text documents.
+# Keep repository-facing docs visible on GitHub.
+*.md
+README.md
+ARCHITECTURE.md
+AGENTS.md
+
+# Date-stamped local exports, reports, and screenshots
+*[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*
+*[0-9][0-9].[0-9][0-9].[0-9][0-9][0-9][0-9]*
+*screenshot*
+*Screenshot*
+
